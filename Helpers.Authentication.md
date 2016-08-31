@@ -1,5 +1,5 @@
 ### How to authenticate
-### Authentication currently supports Simple, Public, Facebook, ArmorGames, and Kongregate.
+#### Authentication currently supports Simple, Public, Facebook, ArmorGames, and Kongregate.
 #### In this example, we are using [Everybody Edits](http://everybodyedits.com), you can change the game-id appropriately.
 
 ```csharp
