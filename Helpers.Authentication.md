@@ -1,4 +1,4 @@
-## How to connect to Simple/Public/Facebook/Kongregate/ArmorGames/etc
+### How to connect to Simple/Public/Facebook/Kongregate/ArmorGames/etc
 #### In this example, we are using [Everybody Edits](http://everybodyedits.com), you can change the game-id appropriately.
 
 ```csharp
