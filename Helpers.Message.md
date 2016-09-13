@@ -1,7 +1,6 @@
-
 > #### Examples
 
-#### Serializing and deserializing messages.
+### Message serialization and deserialization.
 ```csharp
 var message = Message.Create("test", true, 1, 1u, 1L, 1UL, 1f, 1D, "ABC", new byte[2] { 32, 64 });
         
@@ -47,7 +46,7 @@ var deserialized = Message.Deserialize(serialized);
   }
 }
 
-#### Enumerating properties of a dictionary from a Message
+### Enumerating properties of a dictionary from a Message
 ```csharp
 var dictionary = Message.Create("test", true, 1, 1u, 1L, 1UL, 1f, 1D, "ABC", new byte[2] { 32, 64 }).ToDictionary();
 
