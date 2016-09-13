@@ -1,6 +1,7 @@
-### Retrieving the current bandwidth usages
+> #### Examples
+### Retrieving the current bandwidth usage
 ```csharp
-(Int32) connection.GetBandwidth().SentBytes
-(Int32) connection.GetBandwidth().ReceivedBytes
-(DateTime) connection.GetBandwidth().WindowStart // useful for bandwidth usage metrics.
+var sentBytes = connection.GetBandwidth().SentBytes
+var receivedBytes = connection.GetBandwidth().ReceivedBytes
+var windowStarted = connection.GetBandwidth().WindowStart
 ```
