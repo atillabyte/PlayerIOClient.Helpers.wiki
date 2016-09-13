@@ -1,4 +1,5 @@
-### How to use Message extensions.
+
+> #### Examples
 
 #### Serializing and deserializing messages.
 ```csharp
@@ -8,7 +9,7 @@ var serialized = message.Serialize();
 var deserialized = Message.Deserialize(serialized);
 ```
 
-##### Returns
+> #### Returns
 ```json
 {
   "type": "test",
@@ -45,8 +46,8 @@ var deserialized = Message.Deserialize(serialized);
     }
   }
 }
-```
-#### Converting a Message into a Dictionary
+
+#### Enumerating properties of a dictionary from a Message
 ```csharp
 var dictionary = Message.Create("test", true, 1, 1u, 1L, 1UL, 1f, 1D, "ABC", new byte[2] { 32, 64 }).ToDictionary();
 
