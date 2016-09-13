@@ -1,5 +1,7 @@
-##Demonstrations
-* [How to use Helpers.Authentication](Helpers.Authentication)
-* [How to use Helpers.Connections](Helpers.Connections)
-* [How to use Helpers.DatabaseObject](Helpers.DatabaseObject)
-* [How to use Helpers.Message](Helpers.Message)
+## Documentation and Examples
+
+* [Helpers.Authentication](Helpers.Authentication)
+* [Helpers.Connections](Helpers.Connections)
+* [Helpers.DatabaseObject](Helpers.DatabaseObject)
+* [Helpers.Message](Helpers.Message)
+* [Helpers.Client](Helpers.Client)
