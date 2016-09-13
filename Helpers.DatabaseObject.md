@@ -1,6 +1,6 @@
-### How to convert a DatabaseObject to a Dictionary.
-
+> #### Examples
 ##### In this example, we are using [Everybody Edits](http://everybodyedits.com), you can change the game-id appropriately.
+### Dictionary
 ```csharp
 var client = Authentication.LogOn("everybody-edits-su9rn58o40itdbnw69plyw", "guest", "guest");
 var dictionary = client.BigDB.Load("config", "config").ToDictionary();
@@ -18,9 +18,8 @@ var output = JsonConvert.SerializeObject(dictionary, Formatting.Indented);
   "scheduled": "2016-08-03T20:18:00"
 }
 ```
-
 ### Versioning
-#### The Version property correlates to the amount of times a DatabaseObject has been saved.
+#### The Version property correlates to the total amount of DatabaseObject saves.
 ```csharp
 var client = Authentication.LogOn("everybody-edits-su9rn58o40itdbnw69plyw", "guest", "guest");
 var version = client.BigDB.Load("config", "config").Version();
