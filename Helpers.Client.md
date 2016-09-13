@@ -1,5 +1,4 @@
 > #### Notes
-
 1. You must already have an existing client to override the Token.
 *  The ConnectUserId will remain as it was prior — this is currently an issue [#1](../issues/1).
 
