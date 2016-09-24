@@ -23,7 +23,7 @@ var deserialized = MessageConverter.Deserialize(serialized);
 
 ### Enumerating properties of a dictionary from a Message
 ```csharp
-var dictionary = Message.Create("fox", "grey", 100, 5.0).ToDictionary();
+var dictionary = Message.Create("bunny", "etc").ToDictionary();
 
 var type = dictionary["type"];
 var properties = dictionary["properties"];
