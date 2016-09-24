@@ -5,7 +5,7 @@
 var message = Message.Create("fox", "grey", 100, 5.0, new byte[] { 25, 50, 75, 100 });
 
 var serialized = message.Serialize();
-var deserialized = Message.Deserialize(serialized);
+var deserialized = MessageConverter.Deserialize(serialized);
 ```
 
 > #### Returns
